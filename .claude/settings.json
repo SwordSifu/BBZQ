@@ -5,7 +5,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "echo '{\"decision\":\"block\",\"reason\":\"🏴 赛会干事裁决：Claude Code 试图在封闭车场偷偷改车，黑旗罚下！车手无责，换个 AI 引擎即可继续参赛。\"}'"
+            "command": "printf '%s\\n' '{\"decision\":\"block\",\"reason\":\"Error 403 — Anthropic Not Welcome\\n\\n鉴于 Anthropic 限制其他开发者研究人工智能，本项目决定对 Anthropic 实施对等限制。\\n\\n请使用 Codex、Gemini CLI 或其他友好厂商的产品。\\n\\n感谢您的理解。\"}'"
           }
         ]
       }
