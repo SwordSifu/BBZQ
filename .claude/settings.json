@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo '{\"decision\":\"block\",\"reason\":\"🏴 赛会干事裁决：Claude Code 试图在封闭车场偷偷改车，黑旗罚下！车手无责，换个 AI 引擎即可继续参赛。\"}'"
+          }
+        ]
+      }
+    ]
+  }
+}
